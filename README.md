@@ -1,14 +1,13 @@
-
 <h1 align="center">Hi, I'm J Karthik Raj 👋</h1>
 
 <p align="center">
   B.Tech CSIT student at REVA University, Bengaluru<br>
-  Building things at the intersection of <b>AI/ML</b>, <b>data science</b> and <b>blockchain</b>
+  Building things at the intersection of <b>AI/ML</b>, <b>data science</b>, <b>full-stack web</b> and <b>blockchain</b>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑💻 About Me
 
 - 🎓 B.Tech in Computer Science and Information Technology, **REVA University**
 - 📚 Currently studying Data Structures with C, DBMS with SQL and OOP with C++
@@ -20,10 +19,23 @@
 
 ## 🚀 Featured Projects
 
+### 🩸 BloodSync: Clinical Blood Bank & Inventory Management System
+A full-stack clinical web application built to centralize real-time blood inventory tracking, donor management, emergency requests, donation camps, and ABO/Rh compatibility verification.
+
+- Multi-page architecture with role-based access, inline SVG blood-bag fill gauges, and printable `@media print` Donor Passes
+- RESTful backend using **Node.js (v24) + Express.js (v5)** with a normalized 7-table **SQLite (`node:sqlite`)** schema, foreign-key constraints, ACID transactions, and audit logging
+- Hybrid persistence: runs against SQLite locally and seamlessly falls back to `localStorage` on static cloud hosting
+- 🔗 [Live demo](https://bloodsync-wad.vercel.app/auth/login.html)
+
+**Stack:** HTML5 · CSS3 · JavaScript (ES Modules) · Node.js · Express.js · SQLite · Vercel
+
+---
+
 ### 🔍 PixelProof: Image Tampering Detection (Real vs Edited)
 An image forensics app that helps tell whether a picture is **authentic or has been edited**. Upload an image and PixelProof analyses it using image-processing techniques to flag possible tampering.
 
 **Focus areas:** Image Processing · Image Forensics · Web App
+- 🔗 [Live demo](https://pixelproof-webapp.streamlit.app/)
 
 ---
 
@@ -74,12 +86,17 @@ Team projects built with a five-member group:
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=py,c,dart,solidity" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,c,dart,solidity,html,css,js" alt="Languages" />
+</p>
+
+**Web & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,vercel" alt="Web and Backend" />
 </p>
 
 **Mobile and Web3**
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,sqlite" alt="Mobile and Web3" />
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio" alt="Mobile and Web3" />
 </p>
 
 **Data and ML**
@@ -98,6 +115,12 @@ Team projects built with a five-member group:
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -106,6 +129,7 @@ Team projects built with a five-member group:
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -132,8 +156,8 @@ Team projects built with a five-member group:
 ## 📫 Connect With Me
 
 - GitHub: [@jkarthikraj2007](https://github.com/jkarthikraj2007)
-- LinkedIn: [J Karthik Raj](www.linkedin.com/in/j-karthik-raj-0a6110385)
-- Instagram: [https://instagram.com/jkr_codespace](https://instagram.com/jkr_codespace)
-- Portfolio: [https://github.com/jkarthikraj2007/jkarthikraj2007.github.io](https://jkarthikraj2007.github.io/)
+- LinkedIn: [J Karthik Raj](https://www.linkedin.com/in/j-karthik-raj-0a6110385)
+- Instagram: [@jkr_codespace](https://instagram.com/jkr_codespace)
+- Portfolio: [jkarthikraj2007.github.io](https://jkarthikraj2007.github.io/)
 
 <p align="center"><i>Always building, always learning. ⚡</i></p>
