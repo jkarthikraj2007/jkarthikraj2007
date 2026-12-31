@@ -82,6 +82,14 @@ Team projects built with a five-member group:
 
 ---
 
+### 🎨 Alternate Portfolio Editions
+Two themed static portfolio editions built alongside my main portfolio:
+
+- **Comic Version** — Interactive 3D page-turning graphic novel portfolio with Fresh Print / Midnight Manga themes, draggable zero-gravity stickers, and a live GitHub commit log: [Repo](https://github.com/jkarthikraj2007/portfolio-comic-version) · [Live](https://jkarthikraj2007.github.io/portfolio-comic-version/)
+- **Ghibli Version** — Studio Ghibli–inspired dusk portfolio with hand-painted parallax artwork, living canvas animations (viaduct train, lanterns, fireflies), and a synthesized felt-piano soundtrack: [Repo](https://github.com/jkarthikraj2007/portfolio-ghibli-version) · [Live](https://jkarthikraj2007.github.io/portfolio-ghibli-version/)
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -160,5 +168,7 @@ Team projects built with a five-member group:
 - Instagram: [@jkr.missing.semicolon](https://instagram.com/jkr.missing.semicolon)
 - Instagram (Hobby): [@firstdraft.scripts](https://instagram.com/firstdraft.scripts)
 - Portfolio: [jkarthikraj2007.github.io](https://jkarthikraj2007.github.io/)
+- Portfolio (Comic Version): [portfolio-comic-version](https://jkarthikraj2007.github.io/portfolio-comic-version/) ([repo](https://github.com/jkarthikraj2007/portfolio-comic-version))
+- Portfolio (Ghibli Version): [portfolio-ghibli-version](https://jkarthikraj2007.github.io/portfolio-ghibli-version/) ([repo](https://github.com/jkarthikraj2007/portfolio-ghibli-version))
 
 <p align="center"><i>Always building, always learning. ⚡</i></p>
